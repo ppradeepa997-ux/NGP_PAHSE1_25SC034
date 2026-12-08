@@ -22,13 +22,24 @@ class Main{
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         float x=sc.nextFloat();
+        System.out.printf("%f",x);
+        
+    }
+}
+
+4.FLOAT 3 DIGIT AFTER DECIMAL 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        float x=sc.nextFloat();
         System.out.printf("%.3f",x );//if above 5 na roundoff only after the decimal not the value befor decimal
 
         System.out.printf("%.8f",x );
     }
 }
 
-4.CHARACTER
+5.CHARACTER
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -39,3 +50,131 @@ class Main{
     }
 }
 
+6.CHECK GUVEN NUMBER IS EQUALS TO ZERO
+import java.util.*;
+class Main {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a==0)
+            System.out.print("Equals");
+        else
+            System.out.print("Not Equals");
+    }
+}
+
+7.GREATER VALUE
+import java.util.*;
+class Main {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        if(a>b)
+        System.out.print(a+"is greater");
+        else
+                System.out.print(b+"is greater");
+
+    }
+}
+
+8.NEGATIVE OR POSITIVE
+import java.util.*;
+class Main {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a>0)
+        System.out.print("Positive");
+        else if (a<0)
+        System.out.print("Negative");
+        else
+        System.out.print("Zero");
+
+    }
+}
+
+9.DIVISIBLE BY 3 AND REMAINDER PRINT
+import java.util.*;
+class Main {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a%3==0)
+        System.out.print("DIVISIBLE BY 3");
+        else {
+        int x=a%3;
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+x);
+        }
+    }
+}
+
+10.HIHELLO USING DIVISBLE BY 3&5
+i)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        if (x%3==0 && x%5==0){
+            
+            System.out.print("HiHello");
+        }else if(x%3==0){
+            System.out.print("Hi");
+        }else if(x%5==0){
+            System.out.print("Hello");
+        }
+    }
+}
+ii)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        if (x%3==0){
+            System.out.print("hi");
+        }
+        if(x%5==0){
+            System.out.print("Hello");
+        }
+    }
+}
+
+11 LEAP YEAR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        if ((x%4==0 && x%100!=0) || ( x%400==0)){    \\if ((x%4==0 && x%100!=0) || (x%100==0 && x%400==0))
+            System.out.print("leap year");
+        }else{
+            System.out.print(" not leap year");
+        }
+    }
+}
+
+
+
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        int y;
+        if(x<=100){
+            y=x*10;
+        }
+        else if (x>100 && x<=200){
+            y=(x*10)+(x-100)*15;
+        }
+        else if (x<=300&& x>200){
+            y=(x*10)+(x*15)+(x-200)*20;
+        }else{
+            y=1000+(x*15)+(300-x)*25;
+        }
+        System.out.print(y);
+    }
+}
