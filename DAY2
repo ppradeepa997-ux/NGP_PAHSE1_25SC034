@@ -27,3 +27,15 @@ class Main{
         System.out.printf("%.8f",x );
     }
 }
+
+4.CHARACTER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        char a=sc.next().charAt(2);
+        System.out.print(a);
+        
+    }
+}
+
