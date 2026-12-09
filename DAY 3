@@ -194,4 +194,41 @@ class Main{
         
     }
 
+10.REVERSE OF THE VALUE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        int y=0;
+        while(x!=0){ //X<0
+        int a=x%10;
+        y=(y*10)+a;
+        x=x/10;
+        }
+        System.out.print(y);
+        }
+    }
+  11.FIND THE NUMBER OF TIMES THE VALUVE REPEATED
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        int y=sc.nextInt();
+        int z=0;
+        while(x!=0){
+        int a=x%10;
+           if(a==y){
+              z++;
+              
+           }
+           x=x/10;
+        
+        }
+        System.out.print(z);
+        
+        }
+    }
+  
 
