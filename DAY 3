@@ -12,3 +12,69 @@ class Main{
         }
     }
 }
+
+
+2.SSWITCH
+i)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        switch(x){
+            case 1:
+            System.out.print("CSE");
+            break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("cs");
+                break;
+            case 5:
+                System.out.print("Aiml");
+                break;
+            default:
+                System.out.print("invalid");
+                
+        }
+        
+    }
+}
+
+ii)
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        int y=sc.nextInt();
+        char z=sc.next().charAt(0);
+        switch(z){
+            case '+':
+                
+            System.out.print(x+y);
+            break;
+            case '-':
+                System.out.print(x-y);
+                break;
+            case '*':
+                System.out.print(x*y);
+                break;
+            case '/':
+                System.out.print(x/y);
+                break;
+            case '%':
+                System.out.print(x%y);
+                break;
+            default:
+                System.out.print("invalid");
+                
+        }
+        
+    }
+}
