@@ -1,0 +1,14 @@
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int h=sc.nextInt();
+        int m=sc.nextInt();
+        int s=sc.nextInt();
+        if((h>=0 && h<=23)&&(m<=59&&m>=0)&&(s<=59&&s>=0)){
+            System.out.printf("%d %d %d",h,m,s);
+        }else{
+            System.out.print("invalid input");
+        }
+    }
+}
