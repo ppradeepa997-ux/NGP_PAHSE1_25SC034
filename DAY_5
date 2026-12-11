@@ -390,3 +390,31 @@ OPUTPIUT
 5
 2
 found
+13.
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int a[]=new int[n];
+		int temp;
+		
+		for(int i=0; i<n; i++) {
+			a[i]=sc.nextInt();
+		}
+			for(int i=0;i<n-1;i+=2){
+				temp=a[i];
+				a[i]=a[i+1];
+				a[i+1]=temp;
+			}for(int i=0;i<n;i++){
+			System.out.print(a[i]+" ");
+			}
+		
+
+	}
+
+}
+OUTPUT
+5
+10 20 30 40 50
+20 10 40 30 50  
