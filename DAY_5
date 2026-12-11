@@ -317,10 +317,10 @@ class Main {
 		    }	    		    
 		}
 		avg=s/count;
-		System.out.print("average: "+avg);		
+		System.out.printf("average: %d ",avg);		
 	}
 }
 OUTPUT
 4
 12 6 8 9
-average: 9
+average: 9.00
