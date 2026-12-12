@@ -99,7 +99,7 @@ for(int i=0;i<n;i++){
 
 }
 }
-2D ARRAY
+5.2D ARRAY
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -119,3 +119,68 @@ class Main{
         }
     }
 }
+6.rotation loeft
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		
+
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++) {// 10 20 30 40
+				arr[i]=sc.nextInt();
+		}
+		int k=sc.nextInt();//2
+		
+		for(int j=0;j<k;j++){//j=1
+		    int temp=arr[0];//temp=10
+		    for(int i=0;i<n-1;i++){//i=0
+		        arr[i]=arr[i+1];//a[0]=a[1]--->a[0]=20
+		    }
+		    arr[n-1]=temp;//arr[3]=10
+		    
+		}for(int i=0;i<n;i++){
+		    System.out.print(arr[i]+" ");
+		}
+		
+	}
+}	
+	OUTPUT
+4
+1 2 3 4
+2
+3 4 1 2 
+7.right rotation
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		
+
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++) {// 10 20 30 40
+				arr[i]=sc.nextInt();
+		}
+		int k=sc.nextInt();
+		
+		for(int j=0;j<k;j++){
+		    int temp=arr[n-1];
+		    for(int i=n-2;i>=0;i--){
+		        arr[i+1]=arr[i];
+		    }
+		    arr[0]=temp;
+		    
+		}for(int i=0;i<n;i++){
+		    System.out.print(arr[i]+" ");
+		}
+		
+	}
+}	
+
+OUTPUT
+4
+1 2 3 4
+2
+3 4 1 2 
