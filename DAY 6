@@ -69,7 +69,17 @@ for(int i=0;i<n;i++,System.out.println()){
 }
 
 }
-}
+}OUTPUT
+3
+3
+2 3 2 
+3 4 3
+2 3 4
+O/P
+2 3 2 
+3 4 3 
+2 3 4 
+
 
 4.TO PRINT THE PRIMARY AND SECONDAY DIAGONALSOF A 2D ARRAY
 
@@ -99,6 +109,17 @@ for(int i=0;i<n;i++){
 
 }
 }
+OUTPUT
+3
+3
+2 2 2
+3 3 3
+4 4 5
+O/P
+2 
+3 
+5 
+2 3 4 
 5.2D ARRAY
 import java.util.*;
 class Main{
@@ -119,6 +140,15 @@ class Main{
         }
     }
 }
+OUTPUT
+2
+2
+1 2
+3 4
+O/P
+1 2 
+3 4 
+
 6.rotation loeft
 import java.util.*;
 class Main {
