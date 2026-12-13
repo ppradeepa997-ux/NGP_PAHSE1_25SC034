@@ -4,7 +4,8 @@ class Main{
         System.out.print("NGP \"CS\" BSTCH");
     }
 }
-
+OUTPUT
+NGP "CS" BSTCH
 2.MODULO
 import java.util.*;
 class Main{
@@ -15,7 +16,9 @@ class Main{
          
     }
 }
-
+OUTPUT
+53
+3
 3.FLOAT
 import java.util.*;
 class Main{
@@ -26,6 +29,9 @@ class Main{
         
     }
 }
+OUTPIT
+6.45
+6.45
 
 4.FLOAT 3 DIGIT AFTER DECIMAL 
 import java.util.*;
@@ -38,6 +44,10 @@ class Main{
         System.out.printf("%.8f",x );
     }
 }
+OUTPUT
+6.78967889
+6.790 
+6.78967905
 
 5.CHARACTER
 import java.util.*;
@@ -64,6 +74,11 @@ class Main {
             System.out.print("Not Equals");
     }
 }
+OUTPUT
+0
+Equals
+9 
+NOT Equals
 
 7.GREATER VALUE
 import java.util.*;
@@ -79,6 +94,9 @@ class Main {
 
     }
 }
+5
+9
+9 is greatter
 
 8.NEGATIVE OR POSITIVE
 import java.util.*;
@@ -95,6 +113,9 @@ class Main {
 
     }
 }
+output
+-9
+negative
 
 9.DIVISIBLE BY 3 AND REMAINDER PRINT
 import java.util.*;
@@ -110,6 +131,12 @@ class Main {
         }
     }
 }
+OUTPUT
+15
+DIVISIBLE BY 3
+OUTPUT
+17
+NOTDIVISIBLE BY 3 AND REMAINDER IS 2
 
 10.HIHELLO USING DIVISBLE BY 3&5
 i)
@@ -128,6 +155,9 @@ class Main{
         }
     }
 }
+OUTPUT
+15
+HiHello
 ii)
 import java.util.*;
 class Main{
@@ -142,7 +172,9 @@ class Main{
         }
     }
 }
-
+OUTPUT
+9
+Hi
 11 LEAP YEAR
 import java.util.*;
 class Main{
@@ -157,16 +189,19 @@ class Main{
     }
 }
 
-
-
-
+output
+2004
+leap year
+2400
+leap year
+12.
 import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int x=sc.nextInt();
         int y;
-        if(x<=100){
+        if(x<=100){      //94*10
             y=x*10;
         }
         else if (x>100 && x<=200){
@@ -177,6 +212,9 @@ class Main{
         }else{
             y=1000+(x*15)+(300-x)*25;
         }
-        System.out.print(y);
+        System.out.print(y);                   // 340=100+100+100+40
     }
-}
+}                                              // 100=10*100 ,100*15,100*20,40*25
+OUTPUT
+340
+5100
