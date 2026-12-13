@@ -19,6 +19,9 @@ class Main{
         
     }
 }
+OUTPUT
+2356789
+4
 
 2.PRIME NUMBER
 import java.util.*;
@@ -46,8 +49,9 @@ class Main{
         
     }
 }
-
-
+OUTPUT
+7
+prime
 3.PRINT THE PRIME VALUES BETWEEN THE RANGE 
 import java.util.*;
 class Main{
@@ -73,7 +77,18 @@ class Main{
         
     }
 }
-
+OUTPUT
+1
+20
+1 
+2 
+3 
+5 
+7 
+11 
+13 
+17 
+19 
 4.PERFECT NUMBER
 import java.util.*;
 class Main{
@@ -95,7 +110,9 @@ class Main{
             }
     }
 }
-
+OUTPUT
+6
+perfect number
 5.PALINDROME
 import java.util.*;
 class Main{
@@ -118,7 +135,9 @@ class Main{
             }
     }
 }
-
+OUTPUT
+123
+Not palindrome
 
 6.PATTERN *
 i) patter 1
@@ -138,8 +157,12 @@ class Main{
             
     }
 }
-
-
+POUTPUT
+4
+   ****
+  ****
+ ****
+****
 
 ii)patter 2
 import java.util.*;
@@ -158,6 +181,12 @@ class Main{
             
     }
 }
+OUTPUT
+4
+****
+ ****
+  ****
+   ****
 ii)
 import java.util.*;
 class Main{
@@ -165,7 +194,7 @@ class Main{
         Scanner sc=new Scanner(System.in);
             int n=sc.nextInt();
             int row,col;
-            for(row=0;row<n;row++,System.out.println()){
+            for(row=0;row<=n;row++,System.out.println()){
                 for(col=0;col<=n-row;col++){
                     System.out.print("*");
                 }for(col=0;col<=row-1;col++){//-1 to reduce one space
@@ -177,6 +206,15 @@ class Main{
             
     }
 }
+OUTPUT
+5
+************
+***** *****
+****  ****
+***   ***
+**    **
+*     *
+
 
 iii)
 import java.util.*;
@@ -189,7 +227,7 @@ class Main{
                 for(col=0;col<=row;col++){
                     System.out.print("*");
                 }
-                for (col=0;col<=n-row;col++){
+                for (col=0;col<=n-row-1;col++){
                     System.out.print(" ");
                 }for(col=0;col<=row;col++){
                     System.out.print("*");
@@ -198,6 +236,14 @@ class Main{
             
     }
 }
+OUTPUT
+5
+*    *
+**   **
+***  ***
+**** ****
+**********
+
 iv)
 import java.util.*;
 class Main{
@@ -220,6 +266,15 @@ class Main{
             
     }
 }
+OUTPUT
+5
+*          *
+**        **
+***      ***
+****    ****
+*****  *****
+************
+
 v)BUTTERFLY PATTERN
 import java.util.*;
 class Main{
@@ -250,6 +305,15 @@ class Main{
             }
     }
 }
+OUTPUT
+*      *
+**    **
+***  ***
+********
+********
+***  ***
+**    **
+*      *
 vi)DIAMOND
 import java.util.*;
 class Main{
@@ -282,6 +346,19 @@ class Main{
             
     }
 }
+OUTPUT
+5
+**********
+****  ****
+***    ***
+**      **
+*        *
+*        *
+**      **
+***    ***
+****  ****
+**********
+
 7.NUMBER PATTERN
 import java.util.*;
 class Main 
