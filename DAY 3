@@ -14,7 +14,15 @@ class Main{
         }
     }
 }
+OUTPUT 1
+12
+30
+45
+12 30 45
 
+OUTPUT 2
+24 69 66
+invalid input
 
 2.SSWITCH
 i)
@@ -46,7 +54,9 @@ class Main{
         
     }
 }
-
+OUTPUT
+3
+CSBS
 ii)
 
 import java.util.*;
@@ -80,7 +90,12 @@ class Main{
         
     }
 }
-
+OUTPUT
+10 
+5
++
+O/T
+15
 3.PRINTING ELEMENT BETWEEN THE GIVEN RANGE
 
 import java.util.*;
@@ -96,7 +111,11 @@ class Main{
     }
 }
 
-
+OUTPUTR
+1
+10
+O/T
+1 2 3 4 5 6 7 8 9 10
 
 4.FACTORS OF NUMBER
 import java.util.*;
@@ -112,8 +131,9 @@ class Main{
         }
         
     }
-
-
+OUTPUT
+12
+1 2 3 4 6 12
 5.FACTORIAL OF NUMBER
 import java.util.*;
 class Main{
@@ -128,7 +148,9 @@ class Main{
         }
         
     }
-
+OUTPUT
+5
+120
 6.MULTIPLICATION TABLE
 import java.util.*;
 class Main{
@@ -144,6 +166,15 @@ class Main{
         }
         
     }
+OUTPUT
+5
+2
+O/T
+1*2=2
+2*2=4
+3*2=6
+4*2=8
+5*2=10
 7.MULTIPLICATION WITHOUT USING *
 import java.util.*;
 class Main{
@@ -160,6 +191,15 @@ class Main{
         }
         
     }
+OUTPUTY
+5
+2
+O.T
+1*2=2
+2*2=4
+3*2=6
+4*2=8
+5*2=10
 8.COUNT THE NUMBER OF VALUES
 import java.util.*;
 class Main{
@@ -175,8 +215,10 @@ class Main{
         }
         
     }
-
-
+OPUTPUT
+12345
+O/T
+5
 9.ADD ALL THE NUMBERS
 import java.util.*;
 class Main{
@@ -193,7 +235,10 @@ class Main{
         }
         
     }
-
+OUTPUT
+12345
+O/T
+15
 10.REVERSE OF THE VALUE
 import java.util.*;
 class Main{
@@ -209,6 +254,10 @@ class Main{
         System.out.print(y);
         }
     }
+OUTPUT
+12345
+O/T
+54321
   11.FIND THE NUMBER OF TIMES THE VALUVE REPEATED
 import java.util.*;
 class Main{
@@ -230,5 +279,9 @@ class Main{
         
         }
     }
-  
+OUTPUT
+1223452
+2
+O/T
+3  
 
