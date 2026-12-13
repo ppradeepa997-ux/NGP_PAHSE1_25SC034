@@ -194,7 +194,7 @@ output
 leap year
 2400
 leap year
-12.
+12.ELECTRICITY BILL
 import java.util.*;
 class Main{
     public static void main(String[] args){
