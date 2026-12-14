@@ -1,0 +1,187 @@
+1.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.next();// word with space many words nextLine
+        System.out.print(x);
+    }
+}
+OUTPUT
+fire fs
+fire
+2.COUT THE LENGTH OF THE STRING WITHOUT USING IMBUILT 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        int c=0;
+        for(char ch:x.toCharArray())//string to character array
+        c++;
+        System.out.print(c);
+    }
+}
+OUTPUT
+ngpit
+5
+3.COUNT THE NUMBER OF WORDS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine().trim();//trim reduces the unwanted space at starting and ending
+        int c=0;
+        for (char ch:x.toCharArray()){
+            if(ch==' '){
+                c++;
+            }
+        }System.out.print("number of words:"+(c+1));
+    }
+}
+OIUTPUT
+ hi hel oj 
+number of words:3
+
+4.COUNT THE NUMBER OF VOWEL 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();//x=x.toLowerCase()
+        int c=0;
+        for (char ch:x.toCharArray()){
+            if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'){//aeiou
+                c++;
+            }
+        }System.out.print("number of VOWEL:"+c);
+    }
+}
+OUTPUT
+aiutbgh
+number of VOWEL:3
+
+5.conveting cap letters to small without builtin
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        String y="";
+        for(char ch:x.toCharArray()){
+            
+            if((int)ch>=65 && (int)ch<=90){
+                ch=(char)(ch+32);
+                y=y+ch;
+            }else{
+                y=y+ch;
+            } 
+            
+        }
+        System.out.print(y);
+    }
+}
+OUTPUT
+APPLE
+apple
+
+6.capto small ,small to cAP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        for(char ch:x.toCharArray()){
+            
+            if(ch>='A' && ch<='Z'){
+                System.out.print((char)(ch+32));
+               
+            }else if(ch<='z'&&ch>='a'){
+                System.out.print((char)(ch-32));
+            }else{
+                System.out.print(ch);//TO PRINT THE BALANCE symbols and numbers
+            }
+            
+        }
+    }
+}
+OUTPUT
+AppLe@134
+aPPlE@134
+7.REVERSEW THE STRING
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        String y="";
+        for(char ch:x.toCharArray()){//apple,a
+            y=ch+y;                //" "=" "+a->a=p+a->pa=p+pa->ppa=l+ppa->lppa---->elppa
+        }
+         System.out.print(y);
+    }
+}
+OUTPUT
+apple
+elppa
+
+8.NO REPEATING ELEMENTS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:x.toCharArray()){
+               arr[ch]++;                //BASED ON ASCI ORDER IT PRINT
+        }for(int i=0;i<256;i++){
+            if(arr[i]==1){
+                System.out.print((char)(i));
+            }
+        }
+         
+    }
+}
+OUTPUT
+BOTTLE
+BELO
+9.LETTER ALOG WITH THE FREQUENCY
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:x.toCharArray()){
+               arr[ch]++;
+        }for(int i=0;i<256;i++){
+            if(arr[i]>1){
+                System.out.print((char)(i)+""+arr[i]+" ");
+            }
+        }
+         
+    }
+}
+OUTPUT
+aaabbbbhhyygf
+a3 b4 h2 y2 
+10.PALINDROME OF WORDS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        String y="";
+        for(char ch:x.toCharArray()){//ch=a
+               y=y+ch;
+        }if(x.equals(y)){
+            System.out.print("PAlindrome");
+        }else{
+            System.out.print("not palindrome");
+        }
+        }
+        
+    }
+OUTPUT
+amma
+PAlindrome
