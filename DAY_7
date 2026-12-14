@@ -252,6 +252,32 @@ class Main{
 OUTPUT
 i love programm in java
 programm
+15. TWO LONG WORDS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();// i program java or i love java 
+        String arr[]=x.split(" ");//[i,program,java]
+        String lon=" ";
+        int i;
+        for( i=0;i<arr.length;i++){
+            if(arr[i].length()>lon.length())
+            lon=arr[i];
+        } for(i=0;i<arr.length;i++){
+            if (arr[i].length()==lon.length()){
+                
+            System.out.print(arr[i]+" ");
+            
+            }
+            
+        }
+        
+    }
+}
+OUTPUT
+I LOVE JAVA
+LOVE JAVA 
 OUTPUT
 pradeepa
 3
