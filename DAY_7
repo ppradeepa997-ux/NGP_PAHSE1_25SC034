@@ -233,6 +233,25 @@ class Main{
         
     }
 }
+14.LONGEST WORD IN A SENTENCE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();// i program java 
+        String arr[]=x.split(" ");//[i ,program, java]
+        String lon="";
+        for(int i=0;i<arr.length;i++){
+            if(arr[i].length()>lon.length()){//a[i]1>0
+                lon=arr[i];
+            }
+        }
+        System.out.print(lon);
+    }
+}
+OUTPUT
+i love programm in java
+programm
 OUTPUT
 pradeepa
 3
