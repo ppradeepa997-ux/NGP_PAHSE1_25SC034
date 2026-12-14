@@ -25,6 +25,22 @@ class Main{
 OUTPUT
 ngpit
 5
+
+OR
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();//  java  
+        int count=0;
+        String arr[]=x.split(" ");
+        for(int i=0;i<x.length;i++){
+            count++;
+        }
+        System.out.print(count);
+    }
+}
 3.COUNT THE NUMBER OF WORDS
 import java.util.*;
 class Main{
