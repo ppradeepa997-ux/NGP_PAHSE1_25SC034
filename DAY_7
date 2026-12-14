@@ -173,7 +173,7 @@ class Main{
         String x=sc.nextLine();
         String y="";
         for(char ch:x.toCharArray()){//ch=a
-               y=y+ch;
+               y=ch+y;
         }if(x.equals(y)){
             System.out.print("PAlindrome");
         }else{
