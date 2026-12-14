@@ -185,3 +185,55 @@ class Main{
 OUTPUT
 amma
 PAlindrome
+11.STRING BUILDER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        StringBuilder ob=new StringBuilder(s1);
+        
+        System.out.print(ob.append(s2));
+    }
+}
+OUTPUT
+adf
+yhj
+adfyhj
+
+12.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+         int n=sc.nextInt();
+         int m=sc.nextInt();
+         StringBuilder ob=new StringBuilder(s1);
+         System.out.print(ob.delete(n,m));//0 3 delete 0,1,2 not 3
+        
+    }
+}
+OUTPUT
+pradeepa
+0 
+3
+deepa
+13.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+         int n=sc.nextInt();
+        
+         StringBuilder ob=new StringBuilder(s1);
+         System.out.print(ob.deleteCharAt(n));//0 3 delete 0,1,2 not 3
+        
+    }
+}
+OUTPUT
+pradeepa
+3
+praeepa
