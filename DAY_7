@@ -233,6 +233,10 @@ class Main{
         
     }
 }
+OUTPUT
+pradeepa
+3
+praeepa
 14.LONGEST WORD IN A SENTENCE
 import java.util.*;
 class Main{
