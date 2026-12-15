@@ -1,0 +1,135 @@
+1.BINARAY SEARCH
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int tar=sc.nextInt();
+        int mid;
+        int flag=0;
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();//[ 1 2 3 4 5]
+            int l=0;//l=1
+            int h=n-1;//h=5
+            while(l<=h){
+                mid=(l+h)/2;//mid=2=3
+                if(arr[mid]==tar){
+                   System.out.print("Element found");
+                   flag=1;
+                   break;
+                }else if(arr[mid]>tar){
+                    l=mid+1;
+                }else{
+                   h=mid-1;
+                }
+                
+            }
+           
+        }if(flag==0){
+                System.out.print("Element not found");
+        }
+    }
+}
+OUTYPUT
+5
+8
+1 2 3 4 5
+Element not found
+
+2.BUBLE SORT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int i;
+        for( i=0;i<n;i++){
+            arr[i]=sc.nextInt();//[ 5 3 8 1 2]//3 5
+            
+        }for( i=0;i<n;i++){
+            for(int j=0;j<n-1;j++){
+              if(arr[j]>arr[j+1]){
+                int t=arr[j];
+                arr[j]=arr[j+1];//3 3
+                arr[j+1]=t;//3 5
+                }
+                
+            }
+        }for(i=0;i<n;i++){
+            System.out.print(arr[i]+" ");
+        }
+    }
+}
+OUTPUT
+5
+5 3 8 1 2
+1 2 3 5 8 
+3.SEARCHING SORT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        
+        int i;
+        for( i=0;i<n;i++){
+            arr[i]=sc.nextInt();//[ 5 3 8 1 2]//3 5
+            
+        }for( i=0;i<n-1;i++){//cannot traverse for j
+                int m=i;
+            for(int j=i+1;j<n;j++){//1
+             
+                if(arr[j]<arr[m])
+                m=j;
+                
+            }
+            int t=arr[i];
+            arr[i]=arr[m];
+            arr[m]=t;
+        }for(i=0;i<n;i++){
+            System.out.print(arr[i]+" ");
+        }
+       
+    }
+}
+OUTPUT
+5
+5 3 8 7 1
+1 3 5 7 8 
+4.INSERTION SORT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int k;
+        int t=0;
+        
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();//[ 5 3 8 1 2]//3 5
+            
+        }for(int i=0;i<n-1;i++){//i=2->8
+                k=i+1;//k=3->1
+            for(int j=i;j>=0;j--){//8
+               if(arr[k]<arr[j]){
+                t=arr[k];
+                arr[k]=arr[j];
+                arr[j]=t;// 3 5
+                k--;//
+               }
+               
+            }
+        }for(int i=0;i<n;i++){
+            System.out.print(arr[i]+" ");
+        }
+       
+    }
+}
+OUTRPUT
+5
+5 3 8 1 2
+1 2 3 5 8 
