@@ -137,3 +137,29 @@ OUTPUT
 4
 40
 552
+METHODS
+1.NO RETURN NO ARGS
+import java.util.*;
+class Main{
+    void demo(){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        int n=0;
+        for(int i=0;i<x;i++){
+            if(i*i==x){
+                n=1;
+            }
+        }if(n==1){
+            System.out.print("perfect square");
+        }else{
+            System.out.print("not a perfect");
+        }
+    }
+    public static void main(String[] args){
+        Main obj=new Main();
+        obj.demo();
+    }
+}
+OUTPUT
+15
+not a perfect
