@@ -1,0 +1,139 @@
+1.DEFAULT CONSTRUCTOR
+import java .util.*;
+class Main{
+    Main(){
+        System.out.println("constructor working");
+    }
+    public static void main(String[] args){
+        Main obj=new Main();
+        System.out.print("hii");
+        
+    }
+}
+OUTPUT
+constructor working
+hii
+
+import java .util.*;
+class Main{
+    int roll;
+    String name;
+    Main(){
+        System.out.println(roll+" "+name);
+    }
+    public static void main(String[] args){
+        Main obj=new Main();
+        System.out.print("hii");
+        
+    }
+}
+OUTPUT
+0 null
+hii
+2.
+import java .util.*;
+class Main{
+    int roll;
+    String name;
+    Main(int r,String n){
+        this.roll=r;
+        this.name=n;
+        System.out.println(roll+" "+name);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main obj=new Main(r,n);
+        System.out.print("hii");
+        
+    }
+}
+OUTPUT
+12 pradeeoa
+12  pradeeoa
+hii
+3.COPY CONSTRUCTOR
+import java .util.*;
+class Main{
+    int roll;
+    String name;
+    Main(int r,String n){
+      this.roll=r;
+      this.name=n;
+        
+    }Main(Main obj){
+        obj.roll=28;
+        obj.name="abc";
+    }void display(){
+        System.out.println(roll+" "+name);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main obj=new Main(r,n);
+        Main obj2=new Main(obj);
+        obj.display();
+        System.out.println("hii");
+        
+    }
+}
+OUTPUT
+19 pug
+28 abc
+hii
+3.
+import java.util.*;
+class Main{
+    int l;
+    int b;
+    int a;
+    Main(int length,int breat){//receiving from obj
+        this.l=length;
+        this.b=breat;
+        a=l*b;
+    }void display(){
+        System.out.print("area:"+a);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int length=sc.nextInt();
+        int breat=sc.nextInt();
+        Main obj=new Main(length,breat);//sending to constructor
+        obj.display();
+    }
+}
+OUTPUT
+40 30
+area:1200
+4.SIMPLE INTREAST
+import java.util.*;
+class Main{
+    int p;
+    int n;
+    int r;
+    int si;
+    Main(int pri,int rate,int yrs){
+        this.p=pri;
+        this.n=yrs;
+        this.r=rate;
+        this.si=(p*r*n)/100;
+    }void display(){
+        System.out.print(si);
+    }
+
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int pri=sc.nextInt();
+        int yrs=sc.nextInt();
+        int rate=sc.nextInt(); 
+        Main obj=new Main(pri,yrs,rate);//sending to constructor
+        obj.display();
+    }
+}
+OUTPUT
+345
+4
+40
+552
