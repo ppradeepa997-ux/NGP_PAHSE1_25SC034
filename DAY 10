@@ -1,0 +1,22 @@
+1.SINGLE INHERITANCE
+import java.util.*;
+class Grand{
+     void gen1(){
+        System.out.println("silver");
+    }
+}
+class Father extends Grand{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen2();
+        obj.gen1();
+    }
+}
+OUTPUT
+gold
+silver
