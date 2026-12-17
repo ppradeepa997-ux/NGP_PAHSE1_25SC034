@@ -511,3 +511,27 @@ Amount deposited
 Balance after deposit7000.0
 Withdraw successful
 Balance after withdraw 5500.0
+
+8.SUPER
+import java.util.*;
+class A
+{
+    A(){
+        System.out.println("Parent class");
+    }
+}
+class B extends A{
+    int a=10;
+    B(){
+        super();
+        System.out.println("sub class");
+    }
+} 
+class Main{
+    public static void main(String[] args){
+        B obj=new B();
+    }
+}    
+OUTPUT
+Parent class
+sub class
