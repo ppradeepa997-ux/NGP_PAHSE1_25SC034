@@ -365,4 +365,68 @@ Silver
 Gold 11
 Diamond
 
-5.
+5.FINAL CLASSimport
+java.util.*;
+final class Grand{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{//Single inhertance
+    void gen20(){
+        System.out.println("Gold 11");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen1();
+        obj.gen20();
+        
+    }
+}
+OUTPUT
+Main.java:7: error: cannot inherit from final Grand
+class Father extends Grand{//Single inhertance
+                     ^
+1 error
+6.FINAL METHOD
+import java.util.*;
+ class Grand{
+    final void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{
+    void gen1(){
+        System.out.println("Gold 11");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen1();
+        obj.gen1();
+        
+    }
+}
+OUTPUT
+Main.java:8: error: gen1() in Father cannot override gen1() in Grand
+    void gen1(){
+         ^
+  overridden method is final
+1 error
+7.FINAL VARIABLE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        final int x=12;
+        x=13;
+        System.out.print(x);
+    }
+}
+OUTPUT
+Main.java:5: error: cannot assign a value to final variable x
+        x=13;
+        ^
+1 error
