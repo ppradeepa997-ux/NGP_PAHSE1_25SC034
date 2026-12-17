@@ -193,6 +193,7 @@ Main.java:5: error: cannot assign a value to final variable x
         x=13;
         ^
 1 error
+8.ENCAPULATION 
 IMPORTANT REPEATED CODE
 Bank Account Management Using Encapsulation in Java
 Write a Java program to create a class called BankAccount using encapsulation.
@@ -275,7 +276,7 @@ Balance after deposit7000.0
 Withdraw successful
 Balance after withdraw 5500.0
 
-8.SUPER
+8.SUPER KEY WORD
 import java.util.*;
 class A
 {
