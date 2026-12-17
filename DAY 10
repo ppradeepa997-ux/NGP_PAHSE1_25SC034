@@ -20,3 +20,312 @@ class Main{
 OUTPUT
 gold
 silver
+2.MULTILEVEL
+import java.util.*;
+class Grand{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}class Main{
+    public static void main(String[] args){
+        Son obj =new Son();
+        obj.gen1();
+        obj.gen2();
+        obj.gen3();
+    }
+}
+OUTPUT
+Silver
+Gold
+Diamond
+
+3.HYRARCHICAL INHERITANCE
+import java.util.*;
+class Father{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class Son extends Father{
+    void gen31(){
+        System.out.println("Diamond 11");
+    }
+}class Daughter extends Father{
+    void gen32(){
+        System.out.println("Diamond 12");
+    }
+}class Main{
+    public static void main(String[] args){
+        Son obj =new Son();
+        obj.gen2();
+        obj.gen31();
+        Daughter obj1=new Daughter();
+        obj1.gen2();
+        obj1.gen32();
+    }
+}
+OUTPUT
+gold
+Diamond 11
+gold
+Diamond 12
+
+4.HYBRID INHERITANCE
+import java.util.*;
+class Grand{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{//Single inhertance
+    void gen20(){
+        System.out.println("Gold 11");
+    }
+}class Mother extends Father{
+    void gen21(){
+        System.out.println("Gold 12");//multilevel
+    }
+}class Son extends Father{//multilevel inheritance
+    void gen3(){
+        System.out.print("Diamond");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen1();
+        obj.gen20();
+        Mother obj1=new Mother();
+        obj1.gen1();
+        obj1.gen20();
+        obj1.gen21();
+        Son obj2 =new Son();
+        obj2.gen1();
+        obj2.gen20();
+        obj2.gen3();
+    }
+}
+OUTPUT
+Silver
+Gold 11
+Silver
+Gold 11
+Gold 12
+Silver
+Gold 11
+Diamond
+
+5.FINAL CLASSimport
+java.util.*;
+final class Grand{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{//Single inhertance
+    void gen20(){
+        System.out.println("Gold 11");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen1();
+        obj.gen20();
+        
+    }
+}
+OUTPUT
+Main.java:7: error: cannot inherit from final Grand
+class Father extends Grand{//Single inhertance
+                     ^
+1 error
+6.FINAL METHOD
+import java.util.*;
+ class Grand{
+    final void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{
+    void gen1(){
+        System.out.println("Gold 11");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen1();
+        obj.gen1();
+        
+    }
+}
+OUTPUT
+Main.java:8: error: gen1() in Father cannot override gen1() in Grand
+    void gen1(){
+         ^
+  overridden method is final
+1 error
+7.FINAL VARIABLE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        final int x=12;
+        x=13;
+        System.out.print(x);
+    }
+}
+OUTPUT
+Main.java:5: error: cannot assign a value to final variable x
+        x=13;
+        ^
+1 error
+IMPORTANT REPEATED CODE
+Bank Account Management Using Encapsulation in Java
+Write a Java program to create a class called BankAccount using encapsulation.
+
+The class should contain the following:
+
+1. Declare two private variables:
+- accountHolder – to store the account holder's name.
+- balance – to store the account balance.
+2. Create a constructor to initialize the account holder's name and initial balance.
+
+3. Create getter methods:
+- getAccountHolder() – returns the account holder's name.
+- getBalance() – returns the current balance.
+4. Create a deposit() method:
+- If the deposit amount is greater than 0, add it to the balance.
+- Otherwise, display an invalid deposit message.
+5. Create a withdraw() method:
+- If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
+- Otherwise, display an insufficient balance or invalid amount message.
+
+
+
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+OUTPUT
+xyz
+5000.0
+Amount deposited
+Balance after deposit7000.0
+Withdraw successful
+Balance after withdraw 5500.0
+
+8.SUPER
+import java.util.*;
+class A
+{
+    A(){
+        System.out.println("Parent class");
+    }
+}
+class B extends A{
+    int a=10;
+    B(){
+        super();
+        System.out.println("sub class");
+    }
+} 
+class Main{
+    public static void main(String[] args){
+        B obj=new B();
+    }
+}    
+OUTPUT
+Parent class
+sub class
+9.SUPER VARIABLE AND METHOD
+import java.util.*;
+class A
+{
+    int a=10;
+    A(){
+        System.out.println("Parent class");
+    }
+    void display(){
+        System.out.print("super method");
+    }
+}
+class B extends A{
+    
+    B(){
+        super();
+        System.out.println("sub class");
+    }
+    void display(){
+        super.display();
+        System.out.println("sub class display method");
+        System.out.println("Super class variable: "+super.a);
+    }
+} 
+class Main{
+    public static void main(String[] args){
+        B obj=new B();
+        obj.display();
+    }
+}    
+OUTPUT
+Parent class
+sub class
+super methodsub class display method
+Super class variable: 10
