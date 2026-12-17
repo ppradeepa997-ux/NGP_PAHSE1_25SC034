@@ -535,3 +535,38 @@ class Main{
 OUTPUT
 Parent class
 sub class
+9.SUPER VARIABLE AND METHOD
+import java.util.*;
+class A
+{
+    int a=10;
+    A(){
+        System.out.println("Parent class");
+    }
+    void display(){
+        System.out.print("super method");
+    }
+}
+class B extends A{
+    
+    B(){
+        super();
+        System.out.println("sub class");
+    }
+    void display(){
+        super.display();
+        System.out.println("sub class display method");
+        System.out.println("Super class variable: "+super.a);
+    }
+} 
+class Main{
+    public static void main(String[] args){
+        B obj=new B();
+        obj.display();
+    }
+}    
+OUTPUT
+Parent class
+sub class
+super methodsub class display method
+Super class variable: 10
