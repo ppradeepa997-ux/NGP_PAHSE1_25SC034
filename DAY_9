@@ -163,3 +163,206 @@ class Main{
 OUTPUT
 15
 not a perfect
+6.ADAM NUMBER
+import java.util.*;
+
+public class Main {
+
+    int checkAdam() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        int temp = n;
+        int rev = 0;
+
+        // Reverse the number
+        while (temp > 0) {
+            int rem = temp % 10;
+            rev = rev * 10 + rem;
+            temp = temp / 10;
+        }
+
+        int square1 = n * n;
+        int square2 = rev * rev;
+
+        int revSquare = 0;
+
+        // Reverse the square
+        while (square1 > 0) {
+            int rem = square1 % 10;
+            revSquare = revSquare * 10 + rem;
+            square1 = square1 / 10;
+        }
+
+        if (revSquare == square2) {
+            return 1;
+        } else {
+            return 0;
+        }
+    }
+
+    public static void main(String[] args) {
+        Main obj = new Main();
+
+        int result = obj.checkAdam();
+
+        if (result == 1) {
+            System.out.println("Adam Number");
+        } else {
+            System.out.println("Not an Adam Number");
+        }
+    }
+}
+OUTPUT
+Enter a number: 56
+Not an Adam Number
+7.HARSHATH NUMBER
+import java.util.*;
+
+public class Main {
+
+    int checkHarshad(int n) {
+        int temp = n;
+        int sum = 0;
+
+        while (temp > 0) {
+            int rem = temp % 10;
+            sum = sum + rem;
+            temp = temp / 10;
+        }
+
+        if (n % sum == 0) {
+            return 1;
+        } else {
+            return 0;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        Main obj = new Main();
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        int result = obj.checkHarshad(n);
+
+        if (result == 1) {
+            System.out.println("Harshad Number");
+        } else {
+            System.out.println("Not a Harshad Number");
+        }
+    }
+}
+
+OUTPUT
+Enter a number: 56
+Not a Harshad Number
+2.MULTILEVEL
+import java.util.*;
+class Grand{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}class Main{
+    public static void main(String[] args){
+        Son obj =new Son();
+        obj.gen1();
+        obj.gen2();
+        obj.gen3();
+    }
+}
+OUTPUT
+Silver
+Gold
+Diamond
+
+3.HYRARCHICAL INHERITANCE
+import java.util.*;
+class Father{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class Son extends Father{
+    void gen31(){
+        System.out.println("Diamond 11");
+    }
+}class Daughter extends Father{
+    void gen32(){
+        System.out.println("Diamond 12");
+    }
+}class Main{
+    public static void main(String[] args){
+        Son obj =new Son();
+        obj.gen2();
+        obj.gen31();
+        Daughter obj1=new Daughter();
+        obj1.gen2();
+        obj1.gen32();
+    }
+}
+OUTPUT
+gold
+Diamond 11
+gold
+Diamond 12
+
+4.HYBRID INHERITANCE
+import java.util.*;
+class Grand{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grand{//Single inhertance
+    void gen20(){
+        System.out.println("Gold 11");
+    }
+}class Mother extends Father{
+    void gen21(){
+        System.out.println("Gold 12");//multilevel
+    }
+}class Son extends Father{//multilevel inheritance
+    void gen3(){
+        System.out.print("Diamond");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Father obj=new Father();
+        obj.gen1();
+        obj.gen20();
+        Mother obj1=new Mother();
+        obj1.gen1();
+        obj1.gen20();
+        obj1.gen21();
+        Son obj2 =new Son();
+        obj2.gen1();
+        obj2.gen20();
+        obj2.gen3();
+    }
+}
+OUTPUT
+Silver
+Gold 11
+Silver
+Gold 11
+Gold 12
+Silver
+Gold 11
+Diamond
+
+5.
