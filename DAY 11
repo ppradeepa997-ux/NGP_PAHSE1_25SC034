@@ -187,38 +187,31 @@ Register number: 51
 Total marks: 197
 
 5. METHOD OVERRIDING
-import java.util.*;
-class Payment
-{
-    void pay()
-    {
-        System.out.println("Payment should be processed by bank");
+class Payment{
+    void pay(){
+        System.out.print("payment should be processed ");
     }
 }
-class Gpay extends Payment
-{
-    void pay()
-    {
-        System.out.println("PIN is required");
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("pipn required");
     }
 }
-class Creditcard extends Payment
-{
-    void pay()
-    {
-        System.out.println("Number & expiry date is required");
+class Credit extends Payment{
+    void pay(){
+        System.out.println("num& expire date ");
+    }
+}class Main{
+    public static void main(String[] args){
+        Payment obj=new Gpay();
+        obj.pay();
+        Payment obj1=new Credit();
+        obj1.pay();
     }
 }
-class Main
-{
-    public static void main(String args[])
-    {
-        Payment ob = new Gpay();
-        ob.pay();
-        Payment ob1 = new Creditcard();
-        ob1.pay();
-    }
-}
+output
+pipn required
+num& expire date 
 
 
 6. A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
@@ -241,3 +234,92 @@ Develop a Java program by fulfilling the following requirements:
 
 7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
 
+import java.util.*;
+class Shape
+{
+    void calculateArea()
+    {
+        System.out.println("area");
+    }
+}
+class Circle extends Shape
+{
+    double r;
+    Circle(double r)
+    {
+        this.r = r;
+    }
+    void calculateArea()
+    {
+        double a = 3.14*r*r;
+        System.out.println("Area of circle: "+a);
+    }
+}
+class Rectangle extends Shape
+{
+    double l;
+    double b;
+    Rectangle(double l, double b)
+    {
+        this.l = l;
+        this.b = b;
+    }
+    void calculateArea()
+    {
+        double a = l*b;
+        System.out.println("Area of rectangle: "+a);
+    }
+}
+class Triangle extends Shape
+{
+    double b;
+    double h;
+    Triangle(double b, double h)
+    {
+        this.b = b;
+        this.h = h;
+    }
+    void calculateArea()
+    {
+        double a = 0.5*b*h;
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        System.out.println("Shape: ");
+        String a = x.nextLine();
+        if(a.equals("circle"))
+        {
+            System.out.println("Radius: ");
+            double r = x.nextDouble();
+            Shape ob = new Circle(r);
+            ob.calculateArea();
+        }
+        if(a.equals("rectangle"))
+        {
+            System.out.println("Length: ");
+            double l = x.nextDouble();
+            System.out.println("Breadth: ");
+            double b = x.nextDouble();
+            Shape ob = new Rectangle(l,b);
+            ob.calculateArea();
+        }
+        if(a.equals("triangle"))
+        {
+            System.out.println("Base: ");
+            double b = x.nextDouble();
+            System.out.println("height: ");
+            double h = x.nextDouble();
+            Shape ob = new Triangle(b,h);
+            ob.calculateArea();
+        }
+    }
+}
+OUTPUT
+Shape:
+circle
+Radius:
+3
+Area of circle: 28.259999999999998
