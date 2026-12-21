@@ -599,12 +599,14 @@ class Student{
             System.out.println("Discount: 10%");
             dp=(t/100)*10;
             tamt=t-dp;
+            System.out.println("total amount: Rs."+t);
             System.out.println("Discount Amount: "+dp);
             System.out.println("Final Bill Amount: Rs."+tamt);
         }else if(3000<t&&t<=4999){
             System.out.println("Discount: 15%");
             dp=(t/100)*15;
              tamt=t-dp;
+             System.out.println("total amount: Rs."+t);
             System.out.println("Discount Amount: "+dp);
             System.out.println("Final Bill Amount: Rs."+tamt);
         }
@@ -612,6 +614,7 @@ class Student{
             System.out.println("Discount: 20%");
             dp=(t/100)*20;
              tamt=t-dp;
+             System.out.println("total amount: Rs."+t);
             System.out.println("Discount Amount: "+dp);
             System.out.println("Final Bill Amount: Rs."+tamt);
         }
@@ -626,5 +629,8 @@ Enter 5 products prices:
 1000
 5000
 Discount: 20%
+total amount: Rs.5000
 Discount Amount: 1000
 Final Bill Amount: Rs.4000
+
+
