@@ -423,5 +423,208 @@ OUTPUT
 10 20 5
 false
 3
+TOTAL CODE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        LinkedList obj=new LinkedList();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        obj.add(60);
+        obj.addFirst(5);
+        obj.addLast(90);
+        System.out.println(obj.get(2));
+        System.out.println(obj.getFirst());
+        System.out.println(obj.getLast());
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(3);
+                System.out.println(obj);
 
-  
+        obj.removeFirst();
+                System.out.println(obj);
+
+        obj.removeLast();
+                System.out.println(obj);
+
+        System.out.println(obj.contains(10));
+        System.out.print(obj.size());
+        obj.clear();
+        System.out.println(obj.isEmpty());
+       
+    }
+}
+OUTPUT
+6
+10 20 30 40 50 5 60
+20
+5
+90
+[5, 100, 20, 30, 40, 50, 60, 60, 90]
+[5, 100, 20, 40, 50, 60, 60, 90]
+[100, 20, 40, 50, 60, 60, 90]
+[100, 20, 40, 50, 60, 60]
+false
+6true
+
+
+
+
+6.
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+CODE
+import java.util.*;
+class Student{
+    public static void main(String[] args){
+        ArrayList<Integer> obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter 5 subject marks:");
+        int t=0;
+        for(int i=0;i<5;i++){
+            obj.add(sc.nextInt());
+            
+        }
+        System.out.print("Student Marks:");
+        for(int m:obj){
+            System.out.println(m);
+            t=t+m;
+        }
+        System.out.println("Total Marks: "+t);
+        double s=(double)(t/5);
+        System.out.println("Average Marks: "+s);
+       
+    }
+}
+OUTPUT
+Enter 5 subject marks:
+90
+80
+50
+87
+88
+Student Marks:90
+80
+50
+87
+88
+Total Marks: 395
+Average Marks: 79.0
+
+2.
+Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+
+
+code
+import java.util.*;
+class Student{
+    public static void main(String[] args){
+        ArrayList<Integer> obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int t=0;
+        int dp=0;
+        int tamt=0;
+        System.out.println("Enter 5 products prices:");
+        for(int i=0;i<5;i++){
+            obj.add(sc.nextInt());
+        }for(int pd:obj){
+            t=t+pd;
+        }
+        System.out.println(t);
+        if(t<=1000){
+            tamt=t;
+            System.out.print("no discount");
+        }else if(t>1000&&t<=2999){
+            System.out.println("Discount: 10%");
+            dp=(t/100)*10;
+            tamt=t-dp;
+            System.out.println("Discount Amount: "+dp);
+            System.out.println("Final Bill Amount: Rs."+tamt);
+        }else if(3000<t&&t<=4999){
+            System.out.println("Discount: 15%");
+            dp=(t/100)*15;
+             tamt=t-dp;
+            System.out.println("Discount Amount: "+dp);
+            System.out.println("Final Bill Amount: Rs."+tamt);
+        }
+        else if(t>=5000){
+            System.out.println("Discount: 20%");
+            dp=(t/100)*20;
+             tamt=t-dp;
+            System.out.println("Discount Amount: "+dp);
+            System.out.println("Final Bill Amount: Rs."+tamt);
+        }
+    }
+}
+output
+Enter 5 products prices:
+500
+1200
+800
+1500
+1000
+5000
+Discount: 20%
+Discount Amount: 1000
+Final Bill Amount: Rs.4000
