@@ -1,0 +1,125 @@
+1.ARRAYLIST
+  import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList obj=new ArrayList();
+        obj.add(10);
+        obj.add(30.5);
+        obj.add('c');
+        obj.add("Hello");
+        System.out.print(obj);
+    }
+}
+OUTPUT
+[10, 30.5, c, Hello]
+2.INPUT FROM USER
+  import java.util.*;
+class Main{
+    public static void main(String[] args){
+       ArrayList obj=new ArrayList();
+       Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+       System.out.print(obj);
+        
+    }
+}
+OUTPUT
+  4
+30 38 5 6
+[30, 38, 5, 6]
+  
+3.GENERIC FUNCTION
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+       ArrayList<Integer> obj=new ArrayList();
+      obj.add(10);
+      obj.add(50);
+      obj.add(80);
+       System.out.print(obj);
+        
+    }
+}
+output
+  [10, 50, 80]
+
+  4.
+  import java.util.*;
+class Main{
+    public static void main(String[] args){
+       ArrayList obj=new ArrayList();
+      Scanner sc=new Scanner(System.in);
+      int n=sc.nextInt();
+      for(int i=0;i<n;i++){
+          obj.add(sc.nextInt());
+      }
+      System.out.println(obj);
+      obj.add(2,150);
+      System.out.println(obj);
+      System.out.println(obj.get(3));
+    }
+}
+output
+  5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 150, 30, 40, 50]
+30
+  5.SET AND REMOVE METHOD
+  import java.util.*;
+class Main{
+    public static void main(String[] args){
+       ArrayList obj=new ArrayList();
+      Scanner sc=new Scanner(System.in);
+      int n=sc.nextInt();
+      for(int i=0;i<n;i++){
+          obj.add(sc.nextInt());
+      }
+      System.out.println(obj);
+      obj.add(3,150);// if 6 means index out of bod error
+      System.out.println(obj);
+      obj.set(4,250);
+      System.out.println(obj);
+      obj.remove(5);
+      System.out.println(obj);
+    }
+}
+OUTPUT
+  5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 30, 150, 40, 50]
+[10, 20, 30, 150, 250, 50]
+[10, 20, 30, 150, 250]
+6.REMOVE THE VALUE
+  import java.util.*;
+class Main{
+    public static void main(String[] args){
+       ArrayList obj=new ArrayList();
+      Scanner sc=new Scanner(System.in);
+      int n=sc.nextInt();
+      for(int i=0;i<n;i++){
+          obj.add(sc.nextInt());
+      }
+      System.out.println(obj);
+      obj.remove(4);
+      System.out.println(obj);
+      obj.remove(Integer.valueOf(100));
+      System.out.println(obj);
+      System.out.println(obj.size());
+    }
+}
+OUTPUT
+  5
+100 20 30 40 50
+[100, 20, 30, 40, 50]
+[100, 20, 30, 40]
+[20, 30, 40]
+3
+7.
+
+  
