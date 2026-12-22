@@ -959,3 +959,459 @@ output
 2
 10 29 
 10
+
+CREATE VECTOR:
+--------------
+Vector<Integer> obj = new Vector<Integer>();
+
+
+1. add()
+-------
+Used to add elements to the Vector.
+
+Syntax:
+obj.add(10);
+obj.add(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner x = new Scanner(System.in);
+        Vector<Integer> obj = new Vector<Integer>();
+        int n = x.nextInt();
+
+        for(int i = 0; i < n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+
+        System.out.println(obj);
+    }
+}
+
+Input:
+2
+10 20
+
+Output:
+[10, 20]
+
+
+2. addElement()
+---------------
+Adds an element to the Vector.
+
+Syntax:
+obj.addElement(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.addElement(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+3. insertElementAt()
+--------------------
+Adds an element at a specific index.
+
+Syntax:
+obj.insertElementAt(5, 0);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.insertElementAt(5, 0);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 10, 20, 30]
+
+
+4. get()
+-------
+Accesses an element using its index.
+
+Syntax:
+obj.get(1);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.get(1));
+    }
+}
+
+Output:
+10
+
+
+5. firstElement()
+-----------------
+Returns the first element.
+
+Syntax:
+obj.firstElement();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.firstElement());
+    }
+}
+
+Output:
+5
+
+
+6. lastElement()
+----------------
+Returns the last element.
+
+Syntax:
+obj.lastElement();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.lastElement());
+    }
+}
+
+Output:
+20
+
+
+7. set()
+-------
+Updates or replaces an element.
+
+Syntax:
+obj.set(1, 100);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        obj.set(1, 100);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 100, 20]
+
+
+8. remove()
+-----------
+Removes an element using its index.
+
+Syntax:
+obj.remove(1);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        obj.remove(1);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 20]
+
+
+9. removeElement()
+------------------
+Removes a particular element.
+
+Syntax:
+obj.removeElement(10);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        obj.removeElement(10);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 20]
+
+
+10. removeElementAt()
+---------------------
+Removes an element at a specific index.
+
+Syntax:
+obj.removeElementAt(1);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        obj.removeElementAt(1);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 20]
+
+
+11. contains()
+--------------
+Checks whether an element exists or not.
+
+Syntax:
+obj.contains(10);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.contains(10));
+    }
+}
+
+Output:
+true
+
+
+12. size()
+----------
+Returns the total number of elements.
+
+Syntax:
+obj.size();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.size());
+    }
+}
+
+Output:
+3
+
+
+13. clear()
+-----------
+Removes all elements from the Vector.
+
+Syntax:
+obj.clear();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        obj.clear();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[]
+
+
+14. isEmpty()
+-------------
+Checks whether the Vector is empty.
+
+Syntax:
+obj.isEmpty();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+
+        obj.clear();
+
+        System.out.println(obj.isEmpty());
+    }
+}
+
+Output:
+true
+
+
+15. indexOf()
+-------------
+Returns the index of a particular element.
+
+Syntax:
+obj.indexOf(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(5);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.indexOf(20));
+    }
+}
+
+Output:
+2
+
+
+16. capacity()
+--------------
+Returns the current capacity of the Vector.
+
+Syntax:
+obj.capacity();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Vector<Integer> obj = new Vector<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.capacity());
+    }
+}
+
+Output:
+10
