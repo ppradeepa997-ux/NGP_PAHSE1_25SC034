@@ -1163,12 +1163,48 @@ q.add(10);
 q.add(20);
 q.add(30);
 q.size();
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Queue<Integer> q=new LinkedList<>();
+        int x=sc.nextInt();
+        for(int i=0;i<x;i++){
+            q.add(sc.nextInt());
+        }
+        
+        System.out.print(q.size());
+
+    }
+}
+output
+3
+10 20 30 
+3
 
 8. isEmpty()
 Checks whether the queue is empty. Returns true if empty, otherwise false.
 Queue<Integer> q = new LinkedList<>();
 q.add(10);
 q.isEmpty();
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Queue<Integer> q=new LinkedList<>();
+        int x=sc.nextInt();
+        for(int i=0;i<x;i++){
+            q.add(sc.nextInt());
+        }
+        
+        System.out.print(q.isEmpty());
+
+    }
+}
+output
+3
+10 20 30
+false
 
 9. contains()
 Checks whether the specified element is present in the queue.
@@ -1176,6 +1212,25 @@ Queue<Integer> q = new LinkedList<>();
 q.add(10);
 q.add(20);
 q.contains(20);
+code
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Queue<Integer> q=new LinkedList<>();
+        int x=sc.nextInt();
+        for(int i=0;i<x;i++){
+            q.add(sc.nextInt());
+        }
+        
+        System.out.print(q.contains(20));
+
+    }
+}
+output
+2
+10 20
+true
 
 10. clear()
 Removes all elements from the queue.
@@ -1184,3 +1239,23 @@ q.add(10);
 q.add(20);
 q.add(30);
 q.clear();
+code
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Queue<Integer> q=new LinkedList<>();
+        int x=sc.nextInt();
+        for(int i=0;i<x;i++){
+            q.add(sc.nextInt());
+        }
+        q.clear();
+        System.out.print(q);
+
+    }
+}
+
+output
+2
+10 20
+[]
