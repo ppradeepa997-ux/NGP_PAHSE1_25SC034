@@ -852,22 +852,110 @@ Output
 11. remove(Object o) 
 Removes the specified element. 
 st.remove(Integer.valueOf(40)); 
-Output 
-[10] 
+code
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Stack<Integer> obj=new Stack();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        obj.remove(Integer.valueOf(40));
+        System.out.print(obj);
+        }
+    
+}
+output
+4
+20 30 40 10 
+[20, 30, 10]
+ 
 12. clear() 
 Removes all elements. 
 st.clear(); 
-Output 
-[] 
+code
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Stack<Integer> obj=new Stack();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        obj.clear();
+        System.out.print(obj);
+        }
+    
+}
+output
+2
+10 20 
+[]
+
 13. size() 
 Returns the number of elements. 
 st.size(); 
+code
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Stack<Integer> obj=new Stack();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        
+        System.out.print(obj.size());
+        }
+    
+}
 Output 
-3 
+2
+10 20 
+2
 14. isEmpty() 
 Checks whether the stack is empty. 
 st.isEmpty(); 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Stack<Integer> obj=new Stack();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        
+        System.out.print(obj.isEmpty());
+        }
+    
+}
+
 Output 
-true 
+2
+10 20 
+false
 15. firstElement() 
 Returns the bottom (first) element
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Stack<Integer> obj=new Stack();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        
+        System.out.print(obj.firstElement());
+        }
+    
+}
+output
+2
+10 29 
+10
