@@ -1,0 +1,148 @@
+TAIL RECURTION
+class Main{
+    static void display(int n){
+        if(n>0){
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    }
+    public static void main(String[] args){
+        int n=3;
+        display(n);
+    }
+}
+output
+3 2 1
+
+head recursion
+import java.util.*;
+class Main{
+    static void display(int n){
+        if(n>0){
+            display(n-1);
+            System.out.print(n+" ");
+            
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        display(n);
+    }
+}
+output
+5
+1 2 3 4 5 
+
+SUM OF NATURAL NUMBERS
+import java.util.*;
+class Main{
+    static int sum(int n){
+        if(n==0)
+        return 0;
+        
+        else
+        return n+sum(n-1);
+            
+        
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        
+        int s=sum(n);
+        System.out.print(s);
+    }
+}
+OUTPUT
+5
+15 
+
+FACTORIAL
+import java.util.*;
+class Main{
+     int fact(int n){
+        if(n==0)
+        return 1;
+        
+        else
+        return n*fact(n-1);
+            
+        
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main obj=new Main();
+        int ans=obj.fact(n);
+        System.out.print(ans);
+    }
+}
+OUTPUT
+5
+120
+3.FIBONANCY SERIES
+import java.util.*;
+class Main{
+     int fact(int n){
+        if(n==0)
+        return 0;
+        if(n==1)
+        return 1;
+        else
+        return fact(n-1)+fact(n-2);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main obj=new Main();
+        int ans=obj.fact(n);
+        System.out.print(ans);
+    }
+}
+OUTPUT
+7
+13
+
+4.
+class Main{
+   static void fun(int n){
+        if(n==0)
+        return;
+        
+        fun(n-1);
+        fun(n-1);
+        System.out.print("*");
+    }public static void main(String[] args)
+    {
+        fun(3);
+    }
+        
+}
+output
+*******
+
+5.multiple of each digit
+import java.util.*;
+class Main{
+   static int fun(int n){
+        if(n==0)
+        return 1;
+        
+        else{
+            int d=n%10;
+            return d*fun(n/10);
+        }
+        
+    }public static void main(String[] args)
+    {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=fun(n);
+        System.out.print(ans);
+    }
+        
+}
+OUTPUT
+123
+6
