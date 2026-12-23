@@ -146,3 +146,28 @@ class Main{
 OUTPUT
 123
 6
+
+6.RECURSION FOR MULTIPLICATION
+import java.util.*;
+class Main{
+    int fun(int n,int m){//3 3 
+      if(m==0)
+      return 1;
+      else
+      return n*fun(n,m-1);//3*2
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+         Main obj=new Main();
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        int ans =obj.fun(n,m);
+        System.out.print(ans);
+    }
+}
+OUTPUT
+3
+3
+27
+
+7.
