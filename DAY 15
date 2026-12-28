@@ -1,0 +1,138 @@
+1. SUM OF ARRAY ELEMENTS USING RECURSION
+import java.util.*;
+class Main
+{
+    int sum(int a[], int n)
+    {
+        if(n < 0)
+        return 0;
+        else
+        return a[n]+sum(a, n-1);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int a[] = new int[n];
+        for(int i = 0; i<n; i++)
+        a[i] = x.nextInt();
+        Main ob = new Main();
+        int s = ob.sum(a, n-1);
+        System.out.print(s);
+    }
+}
+
+2. FIND THE MAXIMUM ELEMENT FROM THE ARRAY USING RECURSION
+import java.util.*;
+class Main
+{
+    int sum(int a[], int n)
+    {
+        if(n == 1)
+        return a[0];
+        int r = sum(a,n-1);
+        if(a[n-1]>r)
+        return a[n-1];
+        return r;
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int a[] = new int[n];
+        for(int i = 0; i<n; i++)
+        a[i] = x.nextInt();
+        Main ob = new Main();
+        int s = ob.sum(a, n);
+        System.out.print(s);
+    }
+}
+
+3. TO REVERSE THE ARRAY USING RECURSION
+import java.util.*;
+class Main
+{
+    int sum(int a[], int s, int e)
+    {
+        if(s>=e)
+        return 0;
+        int t = a[s];
+        a[s] = a[e];
+        a[e] = t;
+        return sum(a,s+1,e-1);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int a[] = new int[n];
+        for(int i = 0; i<n; i++)
+        a[i] = x.nextInt();
+        Main ob = new Main();
+        ob.sum(a,0,n-1);
+        for(int i:a)
+        System.out.print(i+" ");
+    }
+}
+
+4. TO COUNT CONSICUTIVE ZEROS
+
+import java.util.*;
+public class Main
+{
+    static int mcz(int a[],int n,int m,int fm){
+        if(n==a.length)
+        return fm;
+        if(a[n]==0)
+        m++;
+        else
+        m=0;
+        if(m>fm)
+        fm=m;
+       
+        return mcz(a,n+1,m,fm);
+    }
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a[] = new int[n];
+for(int i=0;i<n;i++){
+   a[i]=sc.nextInt();
+}
+int m=0;
+int fm=0;
+int g=mcz(a,0,m,fm);
+System.out.print(g);
+
+}
+}
+
+OUTPUT:
+14
+1 1 0 0 0 1 0 0 0 1 0 0 0 0
+4
+
+5.REVERSE THE STRING USING RECURSION
+
+import java.util.*;
+public class Main
+{
+    static void rev(char[] a,int s,int e) {
+        if(s>=e)
+            return;
+           
+        char temp=a[s];
+        a[s]=a[e];
+        a[e]=temp;
+        rev(a,s+1,e-1);
+    }
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String n = sc.nextLine();
+char a[]=n.toCharArray();
+int e=a.length-1;
+rev(a,0,e);
+System.out.print(new String(a));
+}
+}
+
+OUTPUT:
+hello
+olleh
