@@ -1,0 +1,108 @@
+1.COMMON NODE CREATION AND DISPLAY
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+OUTPUT
+1 2 3 4 -1
+1 2 3 4 
+
+2.SUM OF VALUES
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void sum(){
+        int sum=0;
+        if(head==null){
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+            Node tail=head;
+            while(tail!=null){
+                sum=sum+tail.data;
+            
+                tail=tail.next;
+            }
+            System.out.print(sum);
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.sum();
+    }
+}
+OUTPUT
+1 2 3 4 5 -1
+15
