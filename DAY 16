@@ -59,12 +59,13 @@ class Node{
     Node(int d){
         this.data=d;
         this.next=null;
+        
     }
+    
 }
 class Main{
     Node head,tail;
-    void insert(int d)
-    {
+    void insert(int d){
         Node n=new Node(d);
         if(head==null){
             head=n;
@@ -75,34 +76,37 @@ class Main{
             tail=n;
         }
     }
-    void sum(){
-        int sum=0;
+    void display(){
         if(head==null){
-            System.out.print("Linked List is Empty");
-            return;
+            System.out.print("empty");
         }
         else{
-            Node tail=head;
-            while(tail!=null){
-                sum=sum+tail.data;
+            int sum=0;
+             Node temp;
+             temp=head;
+              while(temp!=null){
+                sum=sum+temp.data;
+                temp=temp.next;
+              }
+              System.out.print(sum);
             
-                tail=tail.next;
-            }
-            System.out.print(sum);
         }
     }
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int d=sc.nextInt();
-        Main m=new Main();
-        while(d!=-1)
-        {
-            m.insert(d);
+        Main obj=new Main();
+        while(d!=-1){
+            obj.insert(d);
             d=sc.nextInt();
+            
         }
-        m.sum();
+        obj.display();
     }
 }
+
+
+
 OUTPUT
 1 2 3 4 5 -1
 15
@@ -118,8 +122,7 @@ class Node{
 }
 class Main{
     Node head,tail;
-    void insert(int d)
-    {
+    void insert(int d){
         Node n=new Node(d);
         if(head==null){
             head=n;
@@ -129,41 +132,40 @@ class Main{
             tail.next=n;
             tail=n;
         }
-    }
-    void sum(){
-        int ce=0,co=0;
+    }void display(){
+        int co=0,ce=0;
         if(head==null){
-            System.out.print("Linked List is Empty");
-            return;
+            System.out.print("is empty");
+        }else{
+            Node temp;
+            temp=head;
+          while(temp!=null){
+            
+            if(temp.data%2==0)
+            ce++;
+            else
+            co++;
+            temp=temp.next;
+          }
         }
-        else{
-            Node tail=head;
-            while(tail!=null){
-                if(tail.data%2==0){
-                    ce++;
-                }
-                else{
-                    co++;
-                }
-                  tail=tail.next;
-            }
-            System.out.println("even: "+ce);
-            System.out.println("odd:"+co);
-        }
+        System.out.println("even "+ce);
+        System.out.println("odd: "+co);
     }
+
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int d=sc.nextInt();
-        Main m=new Main();
-        while(d!=-1)
-        {
-            m.insert(d);
+        Main obj=new Main();
+        while(d!=-1){
+            obj.insert(d);
             d=sc.nextInt();
-            
         }
-        m.sum();
-    }
+        obj.display();
+        
+    }  
 }
+
+
 OUTPUT
 3 4 5 6 8 1 -1
 even: 3
@@ -239,8 +241,7 @@ class Node{
 }
 class Main{
     Node head,tail;
-    void insert(int d)
-    {
+    void insert(int d){
         Node n=new Node(d);
         if(head==null){
             head=n;
@@ -250,37 +251,40 @@ class Main{
             tail.next=n;
             tail=n;
         }
-    }
-    void sum(){
-        int min=tail.data;
+    }void display(){
+        int co=0,ce=0;
         if(head==null){
-            System.out.print("Linked List is Empty");
-            return;
-        }
-        else{
-            Node tail=head;
-            while(tail!=null){
-                  if(min>tail.data){
-                      min=tail.data;
-                  }
-                  tail=tail.next;
+            System.out.print("is empty");
+        }else{
+            Node temp;
+            temp=head;
+            int min=temp.data;
+          while(temp!=null){
+            if(min>temp.data){
+                min=temp.data;
             }
-            System.out.println(min);
+            temp=temp.next;
+          }
+          System.out.println(min);
         }
+        
     }
+
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int d=sc.nextInt();
-        Main m=new Main();
-        while(d!=-1)
-        {
-            m.insert(d);
+        Main obj=new Main();
+        while(d!=-1){
+            obj.insert(d);
             d=sc.nextInt();
-            
         }
-        m.sum();
-    }
+        obj.display();
+        
+    }  
 }
+
+
+
 OUTPUT
 2 3 70 90 1 -1
 1
