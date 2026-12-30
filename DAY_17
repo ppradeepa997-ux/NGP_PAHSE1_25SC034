@@ -1,0 +1,766 @@
+
+1.DOUBLY CIRCULAR LINKED LIST
+
+import java.util.*;    
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+            tail.next=head;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display(){
+          if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            do
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+            while(tail!=null);
+        }
+    }
+public static void main(String[] args) {
+Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        m.display();
+}
+}
+
+OUTPUT:
+1 2 3 4 -1
+1 2 3 4
+
+==================================================================================================================================================================================================================
+2.INSERT AT FIRST SINGLY LINKED LIST;
+
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void first(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p == 1)
+        {
+            n.next = head;
+            head = n;
+            tail = n;
+            return;
+        }
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.first(v,p);
+        m.display();
+    }
+}
+
+OUTPUT:
+1 2 3 -1
+6 1
+6 1 2 3
+=====================================================================================================================================================================================================================
+
+3.INSERT AT MIDDLE SINGLY LINKED LIST:
+
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void iamp(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p==1)
+        {
+            n.next = head;
+            head = n;
+            tail = n;
+            return;
+        }
+        Node tail = head;
+        for(int i = 1; i<p-1; i++)
+        tail = tail.next;
+        if(tail == null)
+        {
+            System.out.print("Invalid Position");
+            return;
+        }
+        n.next = tail.next;
+        tail.next = n;
+        if(n.next == null)
+        tail.next = n;
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.iamp(v,p);
+        m.display();
+    }
+}
+
+OUTPUT:
+1 2 3 -1
+4 2
+1 4 2 3
+
+==================================================================================================================================================================================================================
+
+4.INSERT AT FIRST AT DOUBLY LINKED LIST:
+
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+        this.prev=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void first(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p == 1)
+        {
+            n.next = head;
+            head.prev= n;
+            head = n;
+            tail=n;
+            return;
+        }
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.first(v,p);
+        m.display();
+    }
+}
+
+===================================================================================================================================================================================================================
+
+5.INSERT AT MIDDLE/END AT DOUBLY LINKED LIST;
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+        this.prev=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void iamp(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p==1)
+        {
+            n.next = head;
+            head.prev = n;
+            head=n;
+            tail = n;
+            return;
+        }
+        Node tail = head;
+        for(int i = 1; i<p-1; i++)
+        tail = tail.next;
+        if(tail == null)
+        {
+            System.out.print("Invalid Position");
+            return;
+        }
+        n.next = tail.next;
+        n.prev=tail;
+        tail.next = n;
+        tail.next.prev=n;
+        if(n.next == null)
+        tail.next = n;
+        n.prev =tail;
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.iamp(v,p);
+        m.display();
+    }
+}
+OUTPUT:
+1 2 3 4 -1
+22 5
+1 2 3 4 22
+
+================================================================================================================================================================================================================
+
+6.INSERT AT FIRST AT SINGLY CIRCULAR LINKED LIST:
+
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void first(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p == 1)
+        {
+            n.next = head;
+            head = n;
+            tail.next= n;
+        }
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail= n;
+            tail.next=head;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+            tail.next=head;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            do
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+             while(tail!=head);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.first(v,p);
+        m.display();
+    }
+}
+OUTPUT:
+12 -1
+31 1
+31 12
+
+===================================================================================================================================================================================================================
+
+7.INSERT AT FIRST AT DOUBLY CIRCULARLINKED LIST:
+
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+        this.prev=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void first(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p == 1)
+        {
+            n.next = head;
+            head.prev=n;
+            tail.next= n;
+            n.prev=tail;
+            head=n;
+        }
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail= n;
+            tail.next=head;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+            tail.next=head;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            do
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+             while(tail!=head);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.first(v,p);
+        m.display();
+    }
+}
+
+====================================================================================================================================================================================================================
+
+8.INSERT AT ANY POS/LAST IN SINGLY CIRCULAR LINKED LIST:
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void iamp(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p==1)
+        {
+            n.next = head;
+            tail.next = n;
+            head =n;
+            return;
+        }
+        Node tail = head;
+        for(int i = 1; i<p-1; i++)
+        tail = tail.next;
+        if(tail == null)
+        {
+            System.out.print("Invalid Position");
+            return;
+        }
+        n.next = tail.next;
+        tail.next = n;
+        if(n.next == null)
+        tail.next = n;
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.iamp(v,p);
+        m.display();
+    }
+}
+OUTPUT:
+1 2 3 -1
+22 2
+1 22 2 3
+
+=========================================================================================================================================================================================================
+
+8.INSERT AT ANY POS/LAST IN DOUBLY CIRCULAR LINKED LIST:
+
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+        this.prev=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void iamp(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p==1)
+        {
+            n.next = head;
+            head.prev = n;
+            head=n;
+            tail = head;
+            return;
+        }
+        Node tail = head;
+        for(int i = 1; i<p-1; i++)
+        tail = tail.next;
+        if(tail == null)
+        {
+            System.out.print("Invalid Position");
+            return;
+        }
+        n.next = tail.next;
+        n.prev=tail;
+        tail.next = n;
+        tail.next.prev=n;
+        if(n.next == null)
+        tail.next = n;
+        n.prev =tail;
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.iamp(v,p);
+        m.display();
+    }
+}
+
+OUTPUT:
+1 2 3 4 -1
+44 3
+1 2 44 3 4
+=============================================================================================================================================================================================================
