@@ -1,0 +1,206 @@
+1LINKED LIST IN QUEUE
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Queue{
+    Node front,rear;
+    Queue(){
+        this.front =null;
+        this.rear=null;
+        
+    }
+    void enqueue(int d){
+        Node n=new Node(d);
+        if(rear==null){
+            front =n;
+            rear=n;
+        }else{
+            rear.next=n;
+            rear=n;
+        }
+        System.out.println(rear.data+" ");
+        
+    }
+    void dequeue(){
+        if(front==null){
+        System.out.println("Queue is empty");
+        return;
+        }
+        System.out.print(front.data+" ");
+        front =front.next;
+    }
+    void display(){
+        Node temp;
+        temp=front;
+        if(front ==null){
+            System.out.println("Queue is enpty");
+        }else{
+            while(temp!=null){
+                System.out.print(temp.data+" ");
+                temp=temp.next;
+            }
+        }
+        
+    }
+}
+class Main
+{
+	public static void main(String[] args) {
+	 Scanner sc=new Scanner(System.in);
+	 Queue obj=new Queue();
+	 while(true){
+	     System.out.println("1.Enqueue");
+	     System.out.println("2.dequeue");
+	     System.out.println("3.Display");
+	     System.out.println("4.Exit");
+	     System.out.println("Enter the chioce");
+	     int y=sc.nextInt();
+	     switch(y){
+	         case 1:
+	             System.out.println("enter the element");
+	             int d=sc.nextInt();
+	             obj.enqueue(d);
+	             break;
+	         case 2:
+	             obj.dequeue();
+	             break;
+	        case 3:
+	            obj.display();
+	            break;
+	       case 4:
+	           return;
+	       default:
+	           System.out.print("Invalid choice");
+	     }
+	 }
+	}
+}
+
+OUTPUT'
+1.Enqueue
+2.dequeue
+3.Display
+4.Exit
+Enter the chioce
+1
+enter the element
+10
+10 
+1.Enqueue
+2.dequeue
+3.Display
+4.Exit
+Enter the chioce
+1
+enter the element
+20
+20 
+1.Enqueue
+2.dequeue
+3.Display
+4.Exit
+Enter the chioce
+1
+enter the element
+30
+30 
+1.Enqueue
+2.dequeue
+3.Display
+4.Exit
+Enter the chioce
+2
+10 1.Enqueue
+2.dequeue
+3.Display
+4.Exit
+Enter the chioce
+3
+20 30 1.Enqueue
+2.dequeue
+3.Display
+4.Exit
+Enter the chioce
+4
+
+
+
+import java.util.*;
+class Stack{
+    char arr[];
+    int top;
+    int n;
+    Stack(int size){
+        this.top=-1;
+        this.arr=new char[size];
+        this.n=size;
+    }
+    void push(char ch){
+        arr[++top]=ch;
+    }
+    void display(){
+        for(int i=top;i>=0;i--){
+            System.out.print(arr[i]);
+        }
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s= sc.nextLine();
+int l =s.length();
+Stack ob=new Stack(l);
+for(int i=0;i<l;i++){
+   char ch =s.charAt(i);
+   ob.push(ch);
+}
+ob.display();
+}
+}
+
+output
+asdf
+fdsa
+
+import java.util.*;
+class Stack{
+    int top;
+    char arr[];
+    int l;
+    Stack(int l){
+        this.top=-1;
+        this.arr=new char[l];
+        this.l=l;
+    }void push(char c){
+        arr[++top]=c;
+    }
+    void display(){
+        for(int i=top;i>=0;i--)
+        System.out.print(arr[i]);
+    }
+}class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        String s=String.valueOf(a);
+        int l=s.length();
+        Stack obj=new Stack(l);
+        for(int i=0;i<l;i++){
+            char c=s.charAt(i);
+            obj.push(c);
+        }
+        obj.display();
+    }
+}
+
+output
+1234
+4321
+
